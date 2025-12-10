@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang = "ja">
+<head>
+<title>web制作講座ミニ</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Web制作講座（ミニ版）</h1>
+<p>このページでは、HTMLとCSSを使ってWebページを作る手順をやさしく解説します。</p>
+
+<nav>
+  <ul>
+    <li><a href="#chapter1">第1章：Web制作とは</a></li>
+    <li><a href="#chapter2">第2章：HTMLとは？</a></li>
+    <li><a href="#chapter3">第3章：CSSとは？</a></li>
+    <li><a href="#chapter4">第4章：実際にやってみよう</a></li>
+  </ul>
+</nav>
+
+
+<!-- 第1章 -->
+<section id="chapter1">
+  <h2>第1章：Web制作とは（概念）</h2>
+  <p>Webページは「HTML」という骨組みと「CSS」という見た目のルールでできています。</p>
+  <p>この2つを組み合わせるとブラウザがそれを画面として形に出してくれます。</p>
+  <p>このWebページでは読み進めて一緒に作業をしていくことでWebページの完成を目指します。</p>
+  <p>最初は仕組みを知って、次にHTMLで骨組みを作り、CSSで色や形をつけます。</p>
+  <p>複数ページをつなげて、画像を入れて、最後はインターネットに公開しましょう。</p>
+  <p>気楽に読み進めながら、少しずつ自分のサイトの形を育てていきましょう。</p>
+</section>
+
+
+<!-- 第2章 -->
+<section id="chapter2">
+  <h2>第2章：HTMLとは？</h2>
+  <p>HTMLは、Webページの骨組みを作るための言語です。</p>
+  <p>見出しや文章、リンクなど、ページの中にある“何がどこにあるか”を決めます。</p>
+  <p>ブラウザは、このHTMLの指示を読み取って、画面に配置していきます。</p>
+  <p>家づくりでたとえると、柱や壁の枠組みを作るイメージに近いです。</p>
+  <p>タグと呼ばれる&lt;&gt;で囲まれた記号を組み合わせることでページを形にします。</p>
+  <p>見た目の色や大きさはまだ決まらず、あくまで“中身の並び順”を作る段階です。</p>
+  <p>HTMLがしっかりしていると、後のデザイン作業もとてもやりやすくなります。</p>
+  <p>この章では、よく使う基本のタグだけを覚えてページの土台を作っていきます。</p>
+  <img src="img/html説明.png" alt="サンプル画像" width="600">
+</section>
+
+
+<!-- 第3章 -->
+<section id="chapter3">
+  <h2>第3章：CSSとは？</h2>
+  <p>CSSは、HTMLで作った骨組みに“見た目”を与えるためのルールです。</p>
+  <p>文字の色や大きさ、背景の色、余白の広さなどを決めてページを整えます。</p>
+  <p>HTMLが家の骨組みだとすれば、CSSは壁の色や家具の配置のような役割です。</p>
+  <p>CSSを書くことで、ページ全体の雰囲気が大きく変えられます。</p>
+  <img src = "img/css説明.png" alt = "css画像" width ="600">
+</section>
+
+
+<!-- 第4章 -->
+<section id="chapter4">
+  <h2>第4章：実際にやってみよう（実作業編）</h2>
+
+  <h3>4-0：フォルダを作ってみる</h3>
+  <p>デスクトップの何もないところで右クリック→「新規作成」→「フォルダー」。</p>
+  <p>フォルダー名を「MyWeb」など好きな名前にします。</p>
+  <p>そのフォルダ内で右クリック→「新規作成」→「テキスト ドキュメント」。</p>
+  <p>名前を「index.html」に書き換えます。</p>
+  <p>この時、拡張子「.html」が見えていない場合は設定変更が必要です。</p>
+  <img src = "img/ファイル作り方説明.png" alt = "作り方画像" width ="300">
+  <img src = "img/テキストファイル作り方説明.png" alt = "拡張子画像" width ="300">
+  <img src = "img/テキストファイル作り方説明_2.png" alt = "拡張子画像" width ="300">
+  <img src = "img/テキストファイル作り方説明_3.png" alt = "拡張子画像" width ="300">
+
+    <h4>Windowsで拡張子を表示する方法</h4>
+    <p>エクスプローラー → 表示 →「ファイル名拡張子」にチェック。</p>
+    <p>これで「index.html」と正しく表示されます。</p>
+    <img src = "img/ファイル名拡張子説明.png" alt = "拡張子画像" width ="300">
+
+  <h3>4-1：HTML文を書いてみよう</h3>
+<pre><code>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;body&gt;
+  &lt;h1&gt;Hello Web!&lt;/h1&gt;
+  &lt;p&gt;これは最初のWebページです。&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+
+
+  <p>保存して index.html をダブルクリックすると、ブラウザに文章が表示されます。</p>
+
+  <h3>4-2：CSSを書いてみよう</h3>
+  <p>フォルダ内で「styles.css」を作り、次の内容を書きます。</p>
+
+  <pre><code>
+body {
+  background-color: #f0faff;
+  color: #222;
+  font-family: sans-serif;
+}
+  </code></pre>
+
+  <p>index.html の &lt;head&gt; に以下を追加します。</p>
+
+  <pre><code>
+&lt;link rel="stylesheet" href="styles.css"&gt;
+  </code></pre>
+
+  <p>保存してブラウザを更新すると背景色が変わります。</p>
+
+  <h3>おまけ：画像を追加してみよう</h3>
+  <p>フォルダ内に「img」フォルダを作り、画像を入れます。</p>
+  <p>画像の名前をsample.pngとしてください。</p>
+  <img src = "img/imgフォルダ説明.png" alt = "png画像" width ="500">
+  <img src = "img/imgフォルダ説明_2.png" alt = "png_2画像" width ="600">
+
+  <p>以下のコードを書いてください</p>
+  <pre><code>
+&lt;img src="img/sample.png" alt="サンプル画像" width="300"&gt
+  </code></pre>
+  <p>これは、imgフォルダにあるsample.pngを参照し、なければサンプル画像という文字を出すという意味です。</p>
+  <p>widthは横幅のピクセル数値です。</p>
+  <p>正しく保存すれば横幅300ピクセルで画像が表示されます。</p>
+</section>
+</body>
+</html>

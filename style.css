@@ -1,0 +1,36 @@
+body {
+  background-color: #f0faff;
+  padding-bottom: 200px; /* 下に200pxの余白 */
+}
+
+h1{
+  background-color: #ff6347;
+}
+
+h2 {
+  background-color: #ffff00;
+}
+
+pre {
+  background: #000000;
+  color: #dcdcdc;
+  padding: 14px 18px;
+  border-radius: 8px;
+  overflow-x: auto;
+}
+
+pre code {
+  color: #dcdcdc;
+}
+
+code {
+  //background: #333;
+  color: #ffe082;
+  padding: 2px 4px;
+  border-radius: 4px;
+}
+
+
+
+
+
